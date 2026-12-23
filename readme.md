@@ -63,13 +63,13 @@ The current generator selects between 24 and 40 given numbers per puzzle.
 ### Solve one puzzle
 
 ```bash
-python sudoku_batch_solver.py sudoku_000001.lp
+python sudoku_solver.py sudoku_000001.lp
 ```
 
 ### Solve every puzzle
 
 ```bash
-python sudoku_batch_solver.py --all
+python sudoku_solver.py --all
 ```
 
 Completed solutions are automatically saved in `solved/`.
