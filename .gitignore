@@ -1,18 +1,9 @@
-# Python
 __pycache__/
 *.py[cod]
 *.pyo
-
-# Virtual environments
 .venv/
 venv/
-
-# Generated Sudoku boards
 boards/
-
-# Logs
 *.log
-
-# IDE
 .vscode/
 .idea/
